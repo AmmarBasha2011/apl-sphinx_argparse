@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_argparse",
+  "package": "sphinx-argparse",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_argparse — مكتبة sphinxarg للغة APL للغة APL",
+  "description": "مكتبة sphinxarg للغة APL. كلمات عربية للغة APL تلف حزمة sphinxarg.",
+  "entry": "sphinx_argparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-argparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_argparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_argparse"
+}
