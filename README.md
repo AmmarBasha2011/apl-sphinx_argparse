@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة sphinx_argparse للغة APL
 
 مكتبة sphinxarg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinxarg`.
